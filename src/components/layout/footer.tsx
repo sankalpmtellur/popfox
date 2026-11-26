@@ -1,0 +1,6 @@
+import Image from "next/image";
+import Link from "next/link";
+
+export function Footer() {
+  return <footer className="bg-ink py-14 text-cream"><div className="shell grid gap-10 md:grid-cols-[1.6fr_1fr_1fr]"><div><div className="relative h-12 w-40"><Image src="/images/popfox-logo.png" alt="Popfox" fill sizes="160px" className="object-contain object-left brightness-0 invert" /></div><p className="mt-5 max-w-sm text-sm leading-6 text-cream/75">Big Crunch. Little Guilt. Flavoured roasted makhana crafted in India for everyday munching.</p></div><div><h2 className="font-extrabold">Explore</h2><div className="mt-4 grid gap-2 text-sm text-cream/75"><Link href="/shop">Shop all</Link><Link href="/story">Our story</Link><Link href="/why-makhana">Why makhana?</Link><Link href="/faq">FAQs</Link></div></div><div><h2 className="font-extrabold">Say hello</h2><div className="mt-4 grid gap-2 text-sm text-cream/75"><a href="mailto:hello@popfox.in">hello@popfox.in</a><a href="https://instagram.com/popfox.in" target="_blank">Instagram: @popfox.in</a><Link href="/contact">Contact</Link></div></div></div><div className="shell mt-12 flex flex-wrap justify-between gap-3 border-t border-cream/25 pt-5 text-xs font-bold tracking-wide text-cream/60"><span>© 2026 POPFOX. All rights reserved.</span><span>BIG CRUNCH. LITTLE GUILT.</span></div></footer>;
+}

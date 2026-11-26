@@ -1,0 +1,6 @@
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
+import { SiteLayout } from "@/components/layout/site-layout";
+import { PageHero } from "@/components/sections/page-hero";
+
+export default function StoryPage() { return <SiteLayout><PageHero eyebrow="Our story" title="A familiar snack, with a fresh point of view." copy="POPFOX grew from a simple Indian kitchen craving: make the humble makhana an everyday snack that feels joyful, bold, and easy to share." /><section className="shell grid gap-8 py-16 sm:grid-cols-2 sm:py-24"><div className="outline-card grid min-h-90 place-items-center bg-green p-8 text-center text-cream"><p className="display text-5xl leading-tight">Clean ingredients.<br /><span className="text-yellow">Clear intentions.</span></p></div><div><p className="text-xs font-extrabold uppercase tracking-[.18em] text-green">What guides us</p><h2 className="display mt-3 text-5xl">Crunch with character.</h2><p className="mt-5 leading-7 text-ink/75">We honour India&apos;s rich agricultural heritage while bringing playful flavour craft and modern packaging to your pantry—so healthy snacking feels like a treat, never a compromise.</p><Link href="/shop" className="button mt-7 bg-orange">Meet the flavours <ArrowRight size={17} /></Link></div></section></SiteLayout>; }
